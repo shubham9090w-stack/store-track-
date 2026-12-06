@@ -1,0 +1,6 @@
+{
+  "name": "VastraFlow – Smart Clothing Shop Management System",
+  "description": "Commercial-grade clothing shop management system for variant-level inventory (size & colour), GST billing and POS, customers, suppliers, purchases, returns/exchanges, and retail analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

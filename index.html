@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StoreTrack – Smart Clothing Shop Management System</title>
+    <meta
+      name="description"
+      content="Commercial-grade clothing shop management system for variant-level inventory (size & colour), GST billing and POS, customers, suppliers, purchases, returns/exchanges, and retail analytics."
+    />
+    <meta property="og:title" content="StoreTrack – Smart Clothing Shop Management System" />
+    <meta
+      property="og:description"
+      content="Commercial-grade clothing shop management system for variant-level inventory (size & colour), GST billing and POS, customers, suppliers, purchases, returns/exchanges, and retail analytics."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230D9488'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EST%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body class="vf-body">
+    <div id="vfAuthRoot" hidden></div>
+
+    <div class="vf-shell" id="vfAppShell">
+      <div class="vf-sidebar-backdrop" id="vfSidebarBackdrop" aria-hidden="true"></div>
+
+      <aside class="vf-sidebar" id="vfSidebar" aria-label="Primary navigation">
+        <div class="vf-sidebar-brand">
+          <a href="#dashboard" class="vf-brand-link" data-preview-module="dashboard">
+            <span class="vf-brand-mark" aria-hidden="true">ST</span>
+            <span class="vf-brand-name">StoreTrack</span>
+          </a>
+          <button type="button" class="vf-sidebar-close d-lg-none" id="vfSidebarClose" aria-label="Close navigation">
+            &times;
+          </button>
+        </div>
+
+        <nav class="vf-sidebar-nav">
+          <div class="vf-nav-group">
+            <div class="vf-nav-group-label">Foundation</div>
+            <ul class="vf-nav-list">
+              <li>
+                <a href="#foundation" class="vf-nav-link" data-preview-module="foundation">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                    <path d="M3 12a9 3 0 0 0 18 0" />
+                  </svg>
+                  <span>Database &amp; Shell</span>
+                </a>
+              </li>
+              <li>
+                <a href="#auth" class="vf-nav-link" data-preview-module="auth">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  <span>Admin Auth</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="vf-nav-group">
+            <div class="vf-nav-group-label">Operations</div>
+            <ul class="vf-nav-list">
+              <li>
+                <a href="#dashboard" class="vf-nav-link is-active" data-preview-module="dashboard" aria-current="page">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                  </svg>
+                  <span>Dashboard</span>
+                </a>
+              </li>
+              <li>
+                <a href="#pos" class="vf-nav-link" data-preview-module="pos">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" />
+                    <path d="M8 7h8" />
+                    <path d="M8 11h8" />
+                    <path d="M8 15h5" />
+                  </svg>
+                  <span>Billing &amp; POS</span>
+                </a>
+              </li>
+              <li>
+                <a href="#inventory" class="vf-nav-link" data-preview-module="inventory">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z" />
+                  </svg>
+                  <span>Inventory</span>
+                </a>
+              </li>
+              <li>
+                <a href="#purchases" class="vf-nav-link" data-preview-module="purchases">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12" />
+                    <path d="m8 11 4 4 4-4" />
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  </svg>
+                  <span>Purchases</span>
+                </a>
+              </li>
+              <li>
+                <a href="#returns" class="vf-nav-link" data-preview-module="returns">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                  </svg>
+                  <span>Returns &amp; Exchanges</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="vf-nav-group">
+            <div class="vf-nav-group-label">Directory</div>
+            <ul class="vf-nav-list">
+              <li>
+                <a href="#customers" class="vf-nav-link" data-preview-module="customers">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                  <span>Customers</span>
+                </a>
+              </li>
+              <li>
+                <a href="#suppliers" class="vf-nav-link" data-preview-module="suppliers">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M10 17h4V5H2v12h3" />
+                    <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5" />
+                    <circle cx="7.5" cy="17.5" r="2.5" />
+                    <circle cx="17.5" cy="17.5" r="2.5" />
+                  </svg>
+                  <span>Suppliers</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="vf-nav-group">
+            <div class="vf-nav-group-label">Insights &amp; System</div>
+            <ul class="vf-nav-list">
+              <li>
+                <a href="#reports" class="vf-nav-link" data-preview-module="reports">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 3v18h18" />
+                    <path d="M18 17V9" />
+                    <path d="M13 17V5" />
+                    <path d="M8 17v-3" />
+                  </svg>
+                  <span>Business Reports</span>
+                </a>
+              </li>
+              <li>
+                <a href="#settings" class="vf-nav-link" data-preview-module="settings">
+                  <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                  </svg>
+                  <span>Settings</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="vf-sidebar-footer">
+          <button type="button" class="vf-nav-link vf-logout-link" id="vfPreviewSignOutBtn">
+            <svg class="vf-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+            <span>Sign Out</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="vf-main-wrapper">
+        <header class="vf-topbar">
+          <div class="vf-topbar-left">
+            <button type="button" class="vf-menu-toggle d-lg-none" id="vfSidebarOpen" aria-label="Open navigation">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+            <div class="vf-breadcrumb">
+              <span class="vf-breadcrumb-root" id="vfBreadcrumbShop">StoreTrack Apparel</span>
+              <span class="vf-breadcrumb-sep" aria-hidden="true">/</span>
+              <h1 class="vf-breadcrumb-current" id="vfBreadcrumbTitle">Dashboard</h1>
+            </div>
+          </div>
+
+          <div class="vf-topbar-right">
+            <button type="button" class="btn vf-btn-primary btn-sm" data-preview-module="pos">
+              New Sale (POS)
+            </button>
+            <div class="vf-admin-meta" id="vfTopbarAdminMeta">
+              <span class="vf-admin-name">Aarav Kulkarni</span>
+              <span class="vf-meta-sep" aria-hidden="true">&middot;</span>
+              <span class="vf-admin-role">Owner</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="vf-content" id="vfStageContent"></main>
+      </div>
+    </div>
+
+    <div class="vf-toast-container" id="vfToastContainer" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<!-- STORETRACK_PREVIEW_SCRIPTS -->
+  </body>
+</html>
